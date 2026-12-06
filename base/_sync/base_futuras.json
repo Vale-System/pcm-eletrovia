@@ -1,8 +1,8 @@
 {
   "base_name": "base_futuras",
   "target_path": "base/base_futuras.json",
-  "lote_id": "base_futuras-20261205-083916-b38f8876",
-  "updated_at_utc": "2026-12-05T08:57:28Z",
-  "sha256": "c59ad57d79608b1f22d64eea4d63b31ade88bf6d857d2d30e0aba95cc342c293",
-  "size_bytes": 8088878
+  "lote_id": "base_futuras-20261206-083919-64997e4b",
+  "updated_at_utc": "2026-12-06T08:53:32Z",
+  "sha256": "0dee0492ce2eb28a2b71d83121d08d8bb3dcafb8d83e74db7919832cd8ee037d",
+  "size_bytes": 8089111
 }
